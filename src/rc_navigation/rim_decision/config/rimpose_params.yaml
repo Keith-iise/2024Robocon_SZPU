@@ -1,0 +1,49 @@
+rim_pose2tf:
+  ros__parameters:
+    #test
+    rim1_initpose_x: 4.99
+    rim1_initpose_y: 0.6
+    rim2_initpose_x: 90.0
+    rim2_initpose_y: -90.0
+
+
+
+    # #all
+    # rim1_initpose_x: 13.575
+    # rim1_initpose_y: -3.60
+    # rim2_initpose_x: 0.625
+    # rim2_initpose_y: -3.60
+
+
+    # #half
+    # rim1_initpose_x: 6.05
+    # rim1_initpose_y: -3.60
+    # rim2_initpose_x: -6.90
+    # rim2_initpose_y: -3.60
+
+
+keyboard_move_rim:
+  ros__parameters:
+    #test
+    rim1_initpose_x: 4.99
+    rim1_initpose_y: 0.6
+    rim2_initpose_x: 90.0
+    rim2_initpose_y: -90.60
+
+
+    # #all
+    # rim1_initpose_x: 13.575
+    # rim1_initpose_y: -3.60
+    # rim2_initpose_x: 0.625
+    # rim2_initpose_y: -3.60
+
+
+    # #half
+    # rim1_initpose_x: 6.05
+    # rim1_initpose_y: -3.60
+    # rim2_initpose_x: -6.90
+    # rim2_initpose_y: -3.60
+
+
+
+

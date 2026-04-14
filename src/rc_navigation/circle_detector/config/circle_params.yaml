@@ -1,0 +1,16 @@
+circle_detector_node:
+  ros__parameters:
+    dbscan_eps: 3.0  # 邻域半径
+    dbscan_min_samples: 1 # 最小样本数
+    min_cluster_size: 15 # 最小聚类点数
+    max_cluster_size: 200 # 最da聚类点数
+    min_aspect_ratio: 1.5
+    max_aspect_ratio: 15.0 # 最大长宽比(过滤长条形)
+    
+    # min_compactness : 0.7 # 最小紧凑度
+
+    min_length: 0.5
+    max_length: 2.5
+    offset_distance: 0.28
+
+
